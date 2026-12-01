@@ -26,7 +26,7 @@ Total: **410,372** lines of code across **10207** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5.9 / 10**
+Overall score: **6.1 / 10**
 
 Lowest-scoring checks:
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 14,542 · **Forks**: 3,187 · **Open issues**: 0 · **Contributors**: 602
+- **Stars**: 14,543 · **Forks**: 3,188 · **Open issues**: 0 · **Contributors**: 602
 
 ## Totals (cumulative)
 
-- **Releases**: 80 · **Merged PRs**: 8848 · **Open PRs**: 47 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 41029
+- **Releases**: 80 · **Merged PRs**: 8848 · **Open PRs**: 48 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 41029
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 51 | 34 | 0 | 0 | 90 |
-| last60d | 2026-10-01 | 0 | 110 | 37 | 0 | 0 | 346 |
-| 90d | 2026-09-01 | 0 | 115 | 38 | 0 | 0 | 363 |
-| last180d | 2026-06-03 | 0 | 137 | 38 | 0 | 0 | 418 |
-| 360d | 2025-12-05 | 1 | 187 | 41 | 0 | 0 | 534 |
-| last720d | 2024-12-10 | 4 | 386 | 44 | 0 | 0 | 992 |
+| 30d | 2026-11-01 | 0 | 51 | 35 | 0 | 0 | 90 |
+| last60d | 2026-10-02 | 0 | 110 | 38 | 0 | 0 | 346 |
+| 90d | 2026-09-02 | 0 | 115 | 39 | 0 | 0 | 363 |
+| last180d | 2026-06-04 | 0 | 137 | 39 | 0 | 0 | 418 |
+| 360d | 2025-12-06 | 1 | 187 | 42 | 0 | 0 | 534 |
+| last720d | 2024-12-11 | 4 | 384 | 45 | 0 | 0 | 992 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for scala lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T11:17:39Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:23:42Z._
