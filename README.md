@@ -14,12 +14,12 @@ x install scala
 
 ## Code insight
 
-Total: **410,372** lines of code across **10207** files in the top 5 languages.
+Total: **411,065** lines of code across **10235** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Scala | 396,083 | 107,091 | 74,019 | 9451 |
-| Java | 8,269 | 1,384 | 1,675 | 724 |
+| Scala | 396,712 | 107,193 | 74,106 | 9465 |
+| Java | 8,333 | 1,384 | 1,693 | 738 |
 | Css | 2,822 | 40 | 466 | 12 |
 | JavaScript | 1,217 | 93 | 175 | 7 |
 | Svg | 861 | 0 | 3 | 13 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.12.21` (2025-12-08)
-- **Last commit**: 2026-11-27
+- **Last commit**: 2026-12-02
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 14,543 · **Forks**: 3,188 · **Open issues**: 0 · **Contributors**: 602
+- **Stars**: 14,546 · **Forks**: 3,190 · **Open issues**: 0 · **Contributors**: 602
 
 ## Totals (cumulative)
 
-- **Releases**: 80 · **Merged PRs**: 8848 · **Open PRs**: 48 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 41029
+- **Releases**: 80 · **Merged PRs**: 8852 · **Open PRs**: 49 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 41047
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 51 | 35 | 0 | 0 | 90 |
-| last60d | 2026-10-02 | 0 | 110 | 38 | 0 | 0 | 346 |
-| 90d | 2026-09-02 | 0 | 115 | 39 | 0 | 0 | 363 |
-| last180d | 2026-06-04 | 0 | 137 | 39 | 0 | 0 | 418 |
-| 360d | 2025-12-06 | 1 | 187 | 42 | 0 | 0 | 534 |
-| last720d | 2024-12-11 | 4 | 384 | 45 | 0 | 0 | 992 |
+| 30d | 2026-11-03 | 0 | 46 | 36 | 0 | 0 | 109 |
+| last60d | 2026-10-04 | 0 | 114 | 39 | 0 | 0 | 365 |
+| 90d | 2026-09-04 | 0 | 118 | 40 | 0 | 0 | 382 |
+| last180d | 2026-06-06 | 0 | 141 | 40 | 0 | 0 | 437 |
+| 360d | 2025-12-08 | 1 | 191 | 43 | 0 | 0 | 553 |
+| last720d | 2024-12-13 | 4 | 381 | 45 | 0 | 0 | 997 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for scala lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T19:23:42Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T00:35:33Z._
