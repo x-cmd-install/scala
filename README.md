@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 14,551 · **Forks**: 3,190 · **Open issues**: 0 · **Contributors**: 602
+- **Stars**: 14,515 · **Forks**: 3,163 · **Open issues**: 0 · **Contributors**: 602
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 27 | 36 | 0 | 0 | 82 |
-| last60d | 2026-10-12 | 0 | 108 | 38 | 0 | 0 | 342 |
-| 90d | 2026-09-12 | 0 | 120 | 39 | 0 | 0 | 391 |
-| last180d | 2026-06-14 | 0 | 143 | 40 | 0 | 0 | 444 |
-| 360d | 2025-12-16 | 0 | 191 | 43 | 0 | 0 | 557 |
-| last720d | 2024-12-21 | 4 | 380 | 45 | 0 | 0 | 989 |
+| 30d | 2026-11-12 | 0 | 26 | 35 | 0 | 0 | 82 |
+| last60d | 2026-10-13 | 0 | 108 | 38 | 0 | 0 | 342 |
+| 90d | 2026-09-13 | 0 | 120 | 39 | 0 | 0 | 391 |
+| last180d | 2026-06-15 | 0 | 142 | 40 | 0 | 0 | 444 |
+| 360d | 2025-12-17 | 0 | 191 | 43 | 0 | 0 | 557 |
+| last720d | 2024-12-22 | 4 | 378 | 45 | 0 | 0 | 989 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for scala lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T17:20:09Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:35:27Z._
