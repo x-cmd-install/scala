@@ -14,11 +14,11 @@ x install scala
 
 ## Code insight
 
-Total: **411,337** lines of code across **10239** files in the top 5 languages.
+Total: **411,354** lines of code across **10240** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Scala | 396,974 | 107,212 | 74,122 | 9467 |
+| Scala | 396,991 | 107,217 | 74,124 | 9468 |
 | Java | 8,343 | 1,386 | 1,693 | 740 |
 | Css | 2,822 | 40 | 466 | 12 |
 | JavaScript | 1,217 | 93 | 175 | 7 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.12.21` (2025-12-08)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2026-12-15
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 14,516 · **Forks**: 3,163 · **Open issues**: 0 · **Contributors**: 602
+- **Stars**: 14,514 · **Forks**: 3,145 · **Open issues**: 0 · **Contributors**: 602
 
 ## Totals (cumulative)
 
-- **Releases**: 80 · **Merged PRs**: 8858 · **Open PRs**: 47 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 41064
+- **Releases**: 80 · **Merged PRs**: 8859 · **Open PRs**: 47 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 41066
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 28 | 33 | 0 | 0 | 75 |
-| last60d | 2026-10-15 | 0 | 110 | 36 | 0 | 0 | 233 |
-| 90d | 2026-09-15 | 0 | 122 | 37 | 0 | 0 | 395 |
-| last180d | 2026-06-17 | 0 | 145 | 38 | 0 | 0 | 447 |
-| 360d | 2025-12-19 | 0 | 194 | 41 | 0 | 0 | 563 |
-| last720d | 2024-12-24 | 4 | 381 | 43 | 0 | 0 | 992 |
+| 30d | 2026-11-15 | 0 | 29 | 33 | 0 | 0 | 77 |
+| last60d | 2026-10-16 | 0 | 107 | 36 | 0 | 0 | 235 |
+| 90d | 2026-09-16 | 0 | 123 | 37 | 0 | 0 | 397 |
+| last180d | 2026-06-18 | 0 | 146 | 38 | 0 | 0 | 449 |
+| 360d | 2025-12-20 | 0 | 195 | 41 | 0 | 0 | 565 |
+| last720d | 2024-12-25 | 4 | 380 | 43 | 0 | 0 | 994 |
 
 ## Release assets
 
@@ -78,21 +78,6 @@ Lowest-scoring checks:
 | [scala-docs-2.13.18.txz](https://github.com/scala/scala/releases/download/v2.13.18/scala-docs-2.13.18.txz) | 56.3 MiB | `native/unknown` |
 | [scala-docs-2.13.18.zip](https://github.com/scala/scala/releases/download/v2.13.18/scala-docs-2.13.18.zip) | 112.4 MiB | `other` |
 
-## Distribution status
-
-Reported by **168** distros on [repology.org](https://repology.org/project/scala). **7** are ✅ on the latest upstream release, **81** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.11.12` | 🪦 legacy |
-| Debian 14 | `2.12.21` | 🪦 legacy |
-| Debian 13 | `2.11.12` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.11.12` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.11.12` | ⚠️ outdated |
-| Homebrew | `3.3.9` | 🪦 legacy |
-| Nix unstable | `3.9.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.13.12` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for scala lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `scala` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -102,4 +87,4 @@ Install metadata for scala lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:26:11Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:53:08Z._
