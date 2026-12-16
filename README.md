@@ -14,11 +14,11 @@ x install scala
 
 ## Code insight
 
-Total: **411,354** lines of code across **10240** files in the top 5 languages.
+Total: **411,391** lines of code across **10241** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Scala | 396,991 | 107,217 | 74,124 | 9468 |
+| Scala | 397,028 | 107,222 | 74,130 | 9469 |
 | Java | 8,343 | 1,386 | 1,693 | 740 |
 | Css | 2,822 | 40 | 466 | 12 |
 | JavaScript | 1,217 | 93 | 175 | 7 |
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 80 · **Merged PRs**: 8859 · **Open PRs**: 47 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 41066
+- **Releases**: 80 · **Merged PRs**: 8860 · **Open PRs**: 46 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 41068
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 29 | 33 | 0 | 0 | 77 |
-| last60d | 2026-10-16 | 0 | 107 | 36 | 0 | 0 | 235 |
-| 90d | 2026-09-16 | 0 | 123 | 37 | 0 | 0 | 397 |
-| last180d | 2026-06-18 | 0 | 146 | 38 | 0 | 0 | 449 |
-| 360d | 2025-12-20 | 0 | 195 | 41 | 0 | 0 | 565 |
-| last720d | 2024-12-25 | 4 | 380 | 43 | 0 | 0 | 994 |
+| 30d | 2026-11-16 | 0 | 29 | 32 | 0 | 0 | 79 |
+| last60d | 2026-10-17 | 0 | 103 | 34 | 0 | 0 | 237 |
+| 90d | 2026-09-17 | 0 | 124 | 36 | 0 | 0 | 399 |
+| last180d | 2026-06-19 | 0 | 147 | 37 | 0 | 0 | 451 |
+| 360d | 2025-12-21 | 0 | 196 | 40 | 0 | 0 | 567 |
+| last720d | 2024-12-26 | 4 | 381 | 42 | 0 | 0 | 994 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for scala lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:53:08Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T16:13:03Z._
