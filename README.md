@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 27 | 33 | 0 | 0 | 29 |
-| last60d | 2026-10-21 | 0 | 84 | 36 | 0 | 0 | 183 |
-| 90d | 2026-09-21 | 0 | 124 | 38 | 0 | 0 | 396 |
-| last180d | 2026-06-23 | 0 | 146 | 39 | 0 | 0 | 451 |
-| 360d | 2025-12-25 | 0 | 196 | 42 | 0 | 0 | 567 |
-| last720d | 2024-12-30 | 4 | 381 | 44 | 0 | 0 | 992 |
+| 30d | 2026-11-21 | 0 | 26 | 33 | 0 | 0 | 29 |
+| last60d | 2026-10-22 | 0 | 83 | 36 | 0 | 0 | 183 |
+| 90d | 2026-09-22 | 0 | 124 | 38 | 0 | 0 | 396 |
+| last180d | 2026-06-24 | 0 | 146 | 39 | 0 | 0 | 451 |
+| 360d | 2025-12-26 | 0 | 196 | 42 | 0 | 0 | 567 |
+| last720d | 2024-12-31 | 4 | 381 | 44 | 0 | 0 | 992 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for scala lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:55:36Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:30:03Z._
