@@ -2,28 +2,6 @@
   srcname: scala
   binname: scala
   visiblename: Scala
-  version: 2.12.4
-  origversion: null
-  status: legacy
-  licenses:
-    - BSD license
-  categories:
-    - Development
-- repo: npackd_stable
-  srcname: scala
-  binname: scala
-  visiblename: Scala
-  version: 2.12.5
-  origversion: null
-  status: legacy
-  licenses:
-    - BSD license
-  categories:
-    - Development
-- repo: npackd_stable
-  srcname: scala
-  binname: scala
-  visiblename: Scala
   version: 2.12.6
   origversion: null
   status: legacy
@@ -53,103 +31,52 @@
     - BSD license
   categories:
     - Development
-- repo: parrot
-  subrepo: parrot/main
+- repo: npackd_stable
   srcname: scala
-  binnames:
-    - scala
-    - scala-library
-    - scala-doc
-  visiblename: scala
-  version: 2.11.12
-  origversion: 2.11.12-6
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - min.huang@alumni.usc.edu
-  categories:
-    - devel
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: scala
-  binnames:
-    - scala
-    - scala-library
-    - scala-doc
-  visiblename: scala
-  version: 2.11.12
-  origversion: 2.11.12-6
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - min.huang@alumni.usc.edu
-  categories:
-    - devel
-- repo: kali_rolling
-  subrepo: main
-  srcname: scala
-  binnames:
-    - scala
-    - scala-library
-  visiblename: scala
-  version: 2.12.21
-  origversion: 2.12.21+ds3-3
-  status: legacy
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - juan.mendezr@proton.me
-  categories:
-    - devel
-- repo: kali_rolling
-  subrepo: main
-  srcname: scala-2.13
-  binnames:
-    - scala-2.13
-    - scala-library-2.13
-  visiblename: scala-2.13
-  version: 2.13.18
-  origversion: 2.13.18+ds2-3
-  status: legacy
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - juan.mendezr@proton.me
-  categories:
-    - devel
-- repo: kali_rolling
-  subrepo: main
-  srcname: scala3
-  binnames:
-    - scala3
-    - scala3-scaladoc
-    - scala3-library
-  visiblename: scala3
-  version: 3.9.0
-  origversion: 3.9.0+ds2-3
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - juan.mendezr@proton.me
-  categories:
-    - devel
-- repo: nix_stable_24_11
-  srcname: scala_2_10
-  visiblename: scala
-  version: 2.10.7
-  origversion: null
-  status: legacy
-  summary: General purpose programming language
-  maintainers:
-    - tim@nequissimus.com
-    - supra4keanu@hotmail.com
-  licenses:
-    - BSD-3-Clause
-- repo: chocolatey
   binname: scala
   visiblename: Scala
-  version: 3.10.1
+  version: 2.12.4
   origversion: null
-  status: newest
-  summary: Scala
+  status: legacy
+  licenses:
+    - BSD license
+  categories:
+    - Development
+- repo: npackd_stable
+  srcname: scala
+  binname: scala
+  visiblename: Scala
+  version: 2.12.5
+  origversion: null
+  status: legacy
+  licenses:
+    - BSD license
+  categories:
+    - Development
+- repo: openbsd
+  srcname: lang/scala
+  binname: scala
+  visiblename: lang/scala
+  version: 3.10.0
+  origversion: null
+  status: outdated
+  summary: general purpose multi-paradigm programming language
+  maintainers:
+    - kirill@korins.ky
+  categories:
+    - lang
+- repo: aur
+  srcname: scala_2.12
+  binname: scala-sources_2.12
+  visiblename: scala-sources_2.12
+  version: 2.12.20
+  origversion: 2.12.20-1
+  status: legacy
+  summary: Scala sources. This is the maintenance version of Scala 2.12.
+  maintainers:
+    - musikolo@aur
+  licenses:
+    - Apache
 - repo: alt_p11
   srcname: scala
   binnames:
@@ -294,18 +221,13 @@
     - musikolo@aur
   licenses:
     - Apache
-- repo: aur
-  srcname: scala_2.12
-  binname: scala-sources_2.12
-  visiblename: scala-sources_2.12
-  version: 2.12.20
-  origversion: 2.12.20-1
-  status: legacy
-  summary: Scala sources. This is the maintenance version of Scala 2.12.
-  maintainers:
-    - musikolo@aur
-  licenses:
-    - Apache
+- repo: chocolatey
+  binname: scala
+  visiblename: Scala
+  version: 3.10.1
+  origversion: null
+  status: newest
+  summary: Scala
 - repo: chromebrew
   srcname: scala
   visiblename: scala
@@ -409,6 +331,18 @@
     - juan.mendezr@proton.me
   categories:
     - devel
+- repo: nix_stable_24_11
+  srcname: scala_2_11
+  visiblename: scala
+  version: 2.11.12
+  origversion: null
+  status: legacy
+  summary: General purpose programming language
+  maintainers:
+    - tim@nequissimus.com
+    - supra4keanu@hotmail.com
+  licenses:
+    - BSD-3-Clause
 - repo: debian_unstable
   subrepo: sid/main
   srcname: scala
@@ -440,6 +374,13 @@
     - juan.mendezr@proton.me
   categories:
     - devel
+- repo: homebrew
+  srcname: scala@2.13
+  visiblename: scala@2.13
+  version: 2.13.18
+  origversion: null
+  status: legacy
+  summary: JVM-based programming language
 - repo: debian_unstable
   subrepo: sid/main
   srcname: scala-2.13
@@ -455,13 +396,6 @@
     - juan.mendezr@proton.me
   categories:
     - devel
-- repo: homebrew
-  srcname: scala@3.3
-  visiblename: scala@3.3
-  version: 3.3.9
-  origversion: null
-  status: legacy
-  summary: JVM-based programming language
 - repo: debian_unstable
   subrepo: sid/main
   srcname: scala3
@@ -630,12 +564,58 @@
   status: legacy
   summary: JVM-based programming language
 - repo: homebrew
-  srcname: scala@2.13
-  visiblename: scala@2.13
-  version: 2.13.18
+  srcname: scala@3.3
+  visiblename: scala@3.3
+  version: 3.3.9
   origversion: null
   status: legacy
   summary: JVM-based programming language
+- repo: kali_rolling
+  subrepo: main
+  srcname: scala
+  binnames:
+    - scala
+    - scala-library
+  visiblename: scala
+  version: 2.12.21
+  origversion: 2.12.21+ds3-3
+  status: legacy
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - juan.mendezr@proton.me
+  categories:
+    - devel
+- repo: kali_rolling
+  subrepo: main
+  srcname: scala-2.13
+  binnames:
+    - scala-2.13
+    - scala-library-2.13
+  visiblename: scala-2.13
+  version: 2.13.18
+  origversion: 2.13.18+ds2-3
+  status: legacy
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - juan.mendezr@proton.me
+  categories:
+    - devel
+- repo: kali_rolling
+  subrepo: main
+  srcname: scala3
+  binnames:
+    - scala3
+    - scala3-scaladoc
+    - scala3-library
+  visiblename: scala3
+  version: 3.9.0
+  origversion: 3.9.0+ds2-3
+  status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - juan.mendezr@proton.me
+  categories:
+    - devel
 - repo: kaos
   subrepo: apps
   srcname: scala
@@ -745,6 +725,18 @@
     - Apache-2
   categories:
     - lang
+- repo: nix_stable_24_05
+  srcname: scala_2_11
+  visiblename: scala
+  version: 2.11.12
+  origversion: null
+  status: legacy
+  summary: A general purpose programming language
+  maintainers:
+    - tim@nequissimus.com
+    - supra4keanu@hotmail.com
+  licenses:
+    - BSD-3-Clause
 - repo: macports
   srcname: lang/scala
   binname: scala3.1
@@ -773,22 +765,6 @@
     - Apache-2
   categories:
     - lang
-- repo: nix_stable_24_11
-  srcname: scala
-  visiblename: scala
-  version: 3.3.3
-  origversion: null
-  status: outdated
-  summary: The Scala 3 compiler, also known as Dotty
-  maintainers:
-    - info+nix@chmist.com
-    - dave.nicponski@gmail.com
-    - supra4keanu@hotmail.com
-    - nki@nkagami.me
-    - hamza.remmal@epfl.ch
-    - dottybot@groupes.epfl.ch
-  licenses:
-    - Apache-2.0
 - repo: macports
   srcname: lang/scala
   binname: scala2.13
@@ -819,9 +795,9 @@
     - lang
 - repo: macports
   srcname: lang/scala
-  binname: scala2.10
-  visiblename: scala2.10
-  version: 2.10.7
+  binname: scala2.11
+  visiblename: scala2.11
+  version: 2.11.12
   origversion: null
   status: legacy
   summary: The Scala Programming Language
@@ -833,9 +809,9 @@
     - lang
 - repo: macports
   srcname: lang/scala
-  binname: scala2.11
-  visiblename: scala2.11
-  version: 2.11.12
+  binname: scala2.10
+  visiblename: scala2.10
+  version: 2.10.7
   origversion: null
   status: legacy
   summary: The Scala Programming Language
@@ -870,18 +846,6 @@
   licenses:
     - BSD-3-Clause
 - repo: nix_stable_24_05
-  srcname: scala_2_11
-  visiblename: scala
-  version: 2.11.12
-  origversion: null
-  status: legacy
-  summary: A general purpose programming language
-  maintainers:
-    - tim@nequissimus.com
-    - supra4keanu@hotmail.com
-  licenses:
-    - BSD-3-Clause
-- repo: nix_stable_24_05
   srcname: scala_2_12
   visiblename: scala
   version: 2.12.18
@@ -907,9 +871,25 @@
   licenses:
     - BSD-3-Clause
 - repo: nix_stable_24_11
-  srcname: scala_2_11
+  srcname: scala
   visiblename: scala
-  version: 2.11.12
+  version: 3.3.3
+  origversion: null
+  status: outdated
+  summary: The Scala 3 compiler, also known as Dotty
+  maintainers:
+    - info+nix@chmist.com
+    - dave.nicponski@gmail.com
+    - supra4keanu@hotmail.com
+    - nki@nkagami.me
+    - hamza.remmal@epfl.ch
+    - dottybot@groupes.epfl.ch
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_24_11
+  srcname: scala_2_10
+  visiblename: scala
+  version: 2.10.7
   origversion: null
   status: legacy
   summary: General purpose programming language
@@ -1182,18 +1162,18 @@
     - supra4keanu@hotmail.com
   licenses:
     - BSD-3-Clause
-- repo: openbsd
-  srcname: lang/scala
-  binname: scala
-  visiblename: lang/scala
-  version: 3.10.0
-  origversion: null
+- repo: vaur
+  srcname: scala
+  binname: scala-docs
+  visiblename: scala-docs
+  version: 2.13.16
+  origversion: 2.13.16-1
   status: outdated
-  summary: general purpose multi-paradigm programming language
+  summary: Scala documentation
   maintainers:
-    - kirill@korins.ky
-  categories:
-    - lang
+    - isomarcte@aur
+  licenses:
+    - Apache-2.0
 - repo: openmandriva_cooker
   subrepo: main/release
   srcname: scala
@@ -1242,7 +1222,7 @@
     - scala-apidoc
   visiblename: scala
   version: 2.13.12
-  origversion: 2.13.12-3.3
+  origversion: 2.13.12-3.4
   status: outdated
   summary: Hybrid functional/object-oriented language for the JVM
   licenses:
@@ -1259,6 +1239,38 @@
   visiblename: scala
   version: 2.11.12
   origversion: 2.11.12-4
+  status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - min.huang@alumni.usc.edu
+  categories:
+    - devel
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: scala
+  binnames:
+    - scala
+    - scala-library
+    - scala-doc
+  visiblename: scala
+  version: 2.11.12
+  origversion: 2.11.12-6
+  status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - min.huang@alumni.usc.edu
+  categories:
+    - devel
+- repo: parrot
+  subrepo: parrot/main
+  srcname: scala
+  binnames:
+    - scala
+    - scala-library
+    - scala-doc
+  visiblename: scala
+  version: 2.11.12
+  origversion: 2.11.12-6
   status: outdated
   maintainers:
     - pkg-java-maintainers@lists.alioth.debian.org
@@ -1506,22 +1518,6 @@
   maintainers:
     - termux@github
 - repo: ubuntu_18_04
-  subrepo: bionic-updates/universe
-  srcname: scala
-  binnames:
-    - scala
-    - scala-library
-    - scala-doc
-  visiblename: scala
-  version: 2.11.12
-  origversion: 2.11.12-4~18.04
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - min.huang@alumni.usc.edu
-  categories:
-    - universe/devel
-- repo: ubuntu_18_04
   subrepo: bionic/universe
   srcname: scala
   binnames:
@@ -1531,6 +1527,22 @@
   visiblename: scala
   version: 2.11.12
   origversion: 2.11.12-2
+  status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - min.huang@alumni.usc.edu
+  categories:
+    - universe/devel
+- repo: ubuntu_18_04
+  subrepo: bionic-updates/universe
+  srcname: scala
+  binnames:
+    - scala
+    - scala-library
+    - scala-doc
+  visiblename: scala
+  version: 2.11.12
+  origversion: 2.11.12-4~18.04
   status: outdated
   maintainers:
     - pkg-java-maintainers@lists.alioth.debian.org
@@ -1711,15 +1723,138 @@
     - juan.mendezr@proton.me
   categories:
     - universe/devel
-- repo: wikidata
-  srcname: Q460584
-  visiblename: Scala
-  version: 3.10.1
-  origversion: null
-  status: newest
-  summary: general-purpose programming language
+- repo: vaur
+  srcname: scala
+  binname: scala
+  visiblename: scala
+  version: 2.13.16
+  origversion: 2.13.16-1
+  status: outdated
+  summary: A Java-interoperable language with object-oriented and functional features
+  maintainers:
+    - isomarcte@aur
   licenses:
-    - Apache License 2.0
+    - Apache-2.0
+- repo: vaur
+  srcname: scala
+  binname: scala-sources
+  visiblename: scala-sources
+  version: 2.13.16
+  origversion: 2.13.16-1
+  status: outdated
+  summary: Scala sources
+  maintainers:
+    - isomarcte@aur
+  licenses:
+    - Apache-2.0
+- repo: vaur
+  srcname: scala_2.10
+  binname: scala-docs_2.10
+  visiblename: scala-docs_2.10
+  version: 2.10.7
+  origversion: 2.10.7-1
+  status: legacy
+  summary: Scala documentation
+  maintainers:
+    - huitseeker@aur
+  licenses:
+    - BSD
+- repo: vaur
+  srcname: scala_2.10
+  binname: scala-sources_2.10
+  visiblename: scala-sources_2.10
+  version: 2.10.7
+  origversion: 2.10.7-1
+  status: legacy
+  summary: Scala sources
+  maintainers:
+    - huitseeker@aur
+  licenses:
+    - BSD
+- repo: vaur
+  srcname: scala_2.10
+  binname: scala_2.10
+  visiblename: scala_2.10
+  version: 2.10.7
+  origversion: 2.10.7-1
+  status: legacy
+  summary: A Java-interoperable language with object-oriented and functional features. This is the maintenance version of Scala 2.10.
+  maintainers:
+    - huitseeker@aur
+  licenses:
+    - BSD
+- repo: vaur
+  srcname: scala_2.12
+  binname: scala-docs_2.12
+  visiblename: scala-docs_2.12
+  version: 2.12.20
+  origversion: 2.12.20-1
+  status: legacy
+  summary: Scala documentation. This is the maintenance version of Scala 2.12.
+  maintainers:
+    - musikolo@aur
+  licenses:
+    - Apache
+- repo: vaur
+  srcname: scala_2.12
+  binname: scala-sources_2.12
+  visiblename: scala-sources_2.12
+  version: 2.12.20
+  origversion: 2.12.20-1
+  status: legacy
+  summary: Scala sources. This is the maintenance version of Scala 2.12.
+  maintainers:
+    - musikolo@aur
+  licenses:
+    - Apache
+- repo: vaur
+  srcname: scala_2.12
+  binname: scala_2.12
+  visiblename: scala_2.12
+  version: 2.12.20
+  origversion: 2.12.20-1
+  status: legacy
+  summary: A Java-interoperable language with object-oriented and functional features. This is the maintenance version of Scala 2.12.
+  maintainers:
+    - musikolo@aur
+  licenses:
+    - Apache
+- repo: vaur
+  srcname: scala211
+  binname: scala211
+  visiblename: scala211
+  version: 2.11.12
+  origversion: 2.11.12-2
+  status: legacy
+  summary: A Java-interoperable language with object-oriented and functional features
+  maintainers:
+    - mbloms@aur
+  licenses:
+    - BSD
+- repo: npackd_stable
+  srcname: scala
+  binname: scala
+  visiblename: Scala
+  version: 2.13.3
+  origversion: null
+  status: legacy
+  licenses:
+    - BSD license
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable
+  srcname: scala
+  binname: scala
+  visiblename: Scala
+  version: 2.10.2
+  origversion: null
+  status: legacy
+  licenses:
+    - BSD license
+  categories:
+    - Development
+  vulnerable: true
 - repo: npackd_stable
   srcname: scala
   binname: scala
@@ -1760,18 +1895,6 @@
   srcname: scala
   binname: scala
   visiblename: Scala
-  version: 2.13.3
-  origversion: null
-  status: legacy
-  licenses:
-    - BSD license
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: scala
-  binname: scala
-  visiblename: Scala
   version: 2.13.4
   origversion: null
   status: legacy
@@ -1799,184 +1922,6 @@
   version: 2.13.6
   origversion: null
   status: outdated
-  licenses:
-    - BSD license
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: scala
-  binname: scala
-  visiblename: Scala
-  version: 2.12.1
-  origversion: null
-  status: legacy
-  licenses:
-    - BSD license
-  categories:
-    - Development
-  vulnerable: true
-- repo: centos_8
-  subrepo: AppStream
-  srcname: scala
-  visiblename: scala
-  version: 2.10.6
-  origversion: 2.10.6-14.module_el8.0.0+82+8ee6c375
-  status: outdated
-  summary: A hybrid functional/object-oriented language for the JVM
-  maintainers:
-    - bugs@centos.org
-  licenses:
-    - BSD and CC0 and Public Domain
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: centos_stream_8
-  subrepo: AppStream
-  srcname: scala
-  visiblename: scala
-  version: 2.10.6
-  origversion: 2.10.6-14.module_el8.0.0+82+8ee6c375
-  status: outdated
-  summary: A hybrid functional/object-oriented language for the JVM
-  maintainers:
-    - bugs@centos.org
-  licenses:
-    - BSD and CC0 and Public Domain
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: chocolatey
-  binname: scala.portable
-  visiblename: Scala (Portable)
-  version: 2.11.4
-  origversion: null
-  status: outdated
-  summary: Scala is a general purpose programming language designed to express common programming patterns in a concise, elegant, and type-safe way.
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: appstream
-  srcname: scala
-  visiblename: scala
-  version: 2.10.6
-  origversion: 2.10.6-14.module+el8+2477+516cbbff
-  status: outdated
-  summary: A hybrid functional/object-oriented language for the JVM
-  licenses:
-    - BSD and CC0 and Public Domain
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: gobolinux
-  srcname: Scala
-  visiblename: Scala
-  version: 2.8.0_bin
-  origversion: null
-  status: outdated
-  summary: A general purpose programming language designed to express common programming patterns in a concise, elegant, and type-safe way.
-  licenses:
-    - BSD
-  vulnerable: true
-- repo: npackd_stable
-  srcname: scala
-  binname: scala
-  visiblename: Scala
-  version: 2.12.2
-  origversion: null
-  status: legacy
-  licenses:
-    - BSD license
-  categories:
-    - Development
-  vulnerable: true
-- repo: macports
-  srcname: lang/scala
-  binname: scala2.9
-  visiblename: scala2.9
-  version: 2.9.3
-  origversion: null
-  status: legacy
-  summary: The Scala Programming Language
-  maintainers:
-    - georgek-dev@github
-  licenses:
-    - BSD
-  categories:
-    - lang
-  vulnerable: true
-- repo: macports
-  srcname: lang/scala
-  binname: scala2.8
-  visiblename: scala2.8
-  version: 2.8.2
-  origversion: null
-  status: legacy
-  summary: The Scala Programming Language
-  maintainers:
-    - georgek-dev@github
-  licenses:
-    - BSD
-  categories:
-    - lang
-  vulnerable: true
-- repo: macports
-  srcname: lang/scala
-  binname: scala2.7
-  visiblename: scala2.7
-  version: 2.7.7
-  origversion: null
-  status: legacy
-  summary: The Scala Programming Language
-  maintainers:
-    - georgek-dev@github
-  licenses:
-    - BSD
-  categories:
-    - lang
-  vulnerable: true
-- repo: npackd_stable
-  srcname: scala
-  binname: scala
-  visiblename: Scala
-  version: 2.12.3
-  origversion: null
-  status: legacy
-  licenses:
-    - BSD license
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: scala
-  binname: scala
-  visiblename: Scala
-  version: 2.10.1
-  origversion: null
-  status: legacy
-  licenses:
-    - BSD license
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: scala
-  binname: scala
-  visiblename: Scala
-  version: 2.10.2
-  origversion: null
-  status: legacy
-  licenses:
-    - BSD license
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: scala
-  binname: scala
-  visiblename: Scala
-  version: 2.10.3
-  origversion: null
-  status: legacy
   licenses:
     - BSD license
   categories:
@@ -2047,6 +1992,172 @@
   binname: scala
   visiblename: Scala
   version: 2.11.8
+  origversion: null
+  status: legacy
+  licenses:
+    - BSD license
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable
+  srcname: scala
+  binname: scala
+  visiblename: Scala
+  version: 2.12.1
+  origversion: null
+  status: legacy
+  licenses:
+    - BSD license
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable
+  srcname: scala
+  binname: scala
+  visiblename: Scala
+  version: 2.12.2
+  origversion: null
+  status: legacy
+  licenses:
+    - BSD license
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable
+  srcname: scala
+  binname: scala
+  visiblename: Scala
+  version: 2.12.3
+  origversion: null
+  status: legacy
+  licenses:
+    - BSD license
+  categories:
+    - Development
+  vulnerable: true
+- repo: centos_8
+  subrepo: AppStream
+  srcname: scala
+  visiblename: scala
+  version: 2.10.6
+  origversion: 2.10.6-14.module_el8.0.0+82+8ee6c375
+  status: outdated
+  summary: A hybrid functional/object-oriented language for the JVM
+  maintainers:
+    - bugs@centos.org
+  licenses:
+    - BSD and CC0 and Public Domain
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: centos_stream_8
+  subrepo: AppStream
+  srcname: scala
+  visiblename: scala
+  version: 2.10.6
+  origversion: 2.10.6-14.module_el8.0.0+82+8ee6c375
+  status: outdated
+  summary: A hybrid functional/object-oriented language for the JVM
+  maintainers:
+    - bugs@centos.org
+  licenses:
+    - BSD and CC0 and Public Domain
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: chocolatey
+  binname: scala.portable
+  visiblename: Scala (Portable)
+  version: 2.11.4
+  origversion: null
+  status: outdated
+  summary: Scala is a general purpose programming language designed to express common programming patterns in a concise, elegant, and type-safe way.
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: appstream
+  srcname: scala
+  visiblename: scala
+  version: 2.10.6
+  origversion: 2.10.6-14.module+el8+2477+516cbbff
+  status: outdated
+  summary: A hybrid functional/object-oriented language for the JVM
+  licenses:
+    - BSD and CC0 and Public Domain
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: gobolinux
+  srcname: Scala
+  visiblename: Scala
+  version: 2.8.0_bin
+  origversion: null
+  status: outdated
+  summary: A general purpose programming language designed to express common programming patterns in a concise, elegant, and type-safe way.
+  licenses:
+    - BSD
+  vulnerable: true
+- repo: macports
+  srcname: lang/scala
+  binname: scala2.9
+  visiblename: scala2.9
+  version: 2.9.3
+  origversion: null
+  status: legacy
+  summary: The Scala Programming Language
+  maintainers:
+    - georgek-dev@github
+  licenses:
+    - BSD
+  categories:
+    - lang
+  vulnerable: true
+- repo: macports
+  srcname: lang/scala
+  binname: scala2.8
+  visiblename: scala2.8
+  version: 2.8.2
+  origversion: null
+  status: legacy
+  summary: The Scala Programming Language
+  maintainers:
+    - georgek-dev@github
+  licenses:
+    - BSD
+  categories:
+    - lang
+  vulnerable: true
+- repo: macports
+  srcname: lang/scala
+  binname: scala2.7
+  visiblename: scala2.7
+  version: 2.7.7
+  origversion: null
+  status: legacy
+  summary: The Scala Programming Language
+  maintainers:
+    - georgek-dev@github
+  licenses:
+    - BSD
+  categories:
+    - lang
+  vulnerable: true
+- repo: npackd_stable
+  srcname: scala
+  binname: scala
+  visiblename: Scala
+  version: 2.10.3
+  origversion: null
+  status: legacy
+  licenses:
+    - BSD license
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable
+  srcname: scala
+  binname: scala
+  visiblename: Scala
+  version: 2.10.1
   origversion: null
   status: legacy
   licenses:
