@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 14,509 · **Forks**: 3,098 · **Open issues**: 0 · **Contributors**: 603
+- **Stars**: 14,509 · **Forks**: 3,097 · **Open issues**: 0 · **Contributors**: 603
 
 ## Totals (cumulative)
 
-- **Releases**: 80 · **Merged PRs**: 8861 · **Open PRs**: 48 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 41071
+- **Releases**: 80 · **Merged PRs**: 8861 · **Open PRs**: 49 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 41071
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 1 | 16 | 0 | 0 | 16 |
-| last60d | 2026-10-31 | 0 | 64 | 36 | 0 | 0 | 148 |
-| 90d | 2026-10-01 | 0 | 123 | 38 | 0 | 0 | 390 |
-| last180d | 2026-07-03 | 0 | 145 | 39 | 0 | 0 | 451 |
-| 360d | 2026-01-04 | 0 | 195 | 42 | 0 | 0 | 567 |
-| last720d | 2025-01-09 | 4 | 373 | 44 | 0 | 0 | 979 |
+| 30d | 2026-12-01 | 0 | 0 | 13 | 0 | 0 | 16 |
+| last60d | 2026-11-01 | 0 | 64 | 37 | 0 | 0 | 148 |
+| 90d | 2026-10-02 | 0 | 123 | 39 | 0 | 0 | 390 |
+| last180d | 2026-07-04 | 0 | 145 | 40 | 0 | 0 | 451 |
+| 360d | 2026-01-05 | 0 | 195 | 43 | 0 | 0 | 567 |
+| last720d | 2025-01-10 | 4 | 371 | 45 | 0 | 0 | 979 |
 
 ## Release assets
 
@@ -78,6 +78,21 @@ Lowest-scoring checks:
 | [scala-docs-2.13.18.txz](https://github.com/scala/scala/releases/download/v2.13.18/scala-docs-2.13.18.txz) | 56.3 MiB | `native/unknown` |
 | [scala-docs-2.13.18.zip](https://github.com/scala/scala/releases/download/v2.13.18/scala-docs-2.13.18.zip) | 112.4 MiB | `other` |
 
+## Distribution status
+
+Reported by **177** distros on [repology.org](https://repology.org/project/scala). **6** are ✅ on the latest upstream release, **84** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2.11.12` | 🪦 legacy |
+| Debian 14 | `2.12.21` | 🪦 legacy |
+| Debian 13 | `2.11.12` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.11.12` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `2.11.12` | ⚠️ outdated |
+| Homebrew | `2.13.18` | 🪦 legacy |
+| Nix unstable | `3.9.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.13.12` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for scala lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `scala` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -87,4 +102,4 @@ Install metadata for scala lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:29:34Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:42:28Z._
